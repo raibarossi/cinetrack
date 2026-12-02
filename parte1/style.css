@@ -212,6 +212,7 @@ nav button.ativo {
 }
 
 
+
 /* ===== FORMULÁRIO ===== */
 
 .form-container {
@@ -220,6 +221,7 @@ nav button.ativo {
     align-items: center;
     gap: var(--espaco);
     margin: 40px auto;
+    padding: 0 var(--espaco);
 }
 
 .titulo-form {
@@ -228,7 +230,27 @@ nav button.ativo {
 
 #form-filme {
     width: 100%;
-    max-width: 500px;
+    max-width: 480px;
+    margin: 0 auto;
+    padding: var(--espaco);
+    background-color: var(--vermelho-escuro);
+    border: 1px solid var(--vermelho);
+    border-radius: var(--raio);
+    box-shadow: 0 1px 10px #0002;
+
+    display: flex;
+    flex-direction: column;
+    gap: var(--espaco);
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.campo label {
+    font-weight: bold;
 }
 
 #form-filme input,
@@ -254,6 +276,30 @@ nav button.ativo {
     min-height: 100px;
     resize: vertical;
 }
+
+#form-filme .acoes {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 8px;
+}
+
+#form-filme .acoes button {
+    padding: 8px 16px;
+    border: 1px solid var(--vermelho);
+    border-radius: var(--raio);
+    font: inherit;
+    cursor: pointer;
+    background-color: var(--vermelho-medio);
+    color: var(--branco);
+}
+
+#form-filme .acoes button[type="submit"] {
+    background-color: var(--vermelho);
+    color: var(--preto);
+    font-weight: bold;
+}
+
 
 /* ===== MODAL ===== */
 

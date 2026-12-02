@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
@@ -28,34 +29,48 @@
 
         <form id="form-filme" class="card">
 
-            <label for="titulo">Título</label>
-            <input id="titulo" name="titulo" type="text" required>
+            <div class="campo">
+                <label for="titulo">Título</label>
+                <input id="titulo" name="titulo" type="text" required>
+            </div>
 
-            <label for="ano">Ano</label>
-            <input id="ano" name="ano" type="number" min="1888" max="2030" required>
+            <div class="campo">
+                <label for="ano">Ano</label>
+                <input id="ano" name="ano" type="number" min="1888" max="2030" required>
+            </div>
 
-            <label for="genero">Gênero</label>
-            <input id="genero" name="genero" type="text" required>
+            <div class="campo">
+                <label for="genero">Gênero</label>
+                <input id="genero" name="genero" type="text" required>
+            </div>
 
-            <label for="url">URL do Pôster</label>
-            <input id="url" name="url" type="url">
+            <div class="campo">
+                <label for="url">URL do Pôster</label>
+                <input id="url" name="url" type="url">
+            </div>
 
-            <label for="status">Status</label>
-            <select id="status" name="status" required>
-                <option value="Assistido">Assistido</option>
-                <option value="Assistindo">Assistindo</option>
-                <option value="Watchlist">Watchlist</option>
-            </select>
+            <div class="campo">
+                <label for="status">Status</label>
+                <select id="status" name="status" required>
+                    <option value="Assistido">Assistido</option>
+                    <option value="Assistindo">Assistindo</option>
+                    <option value="Watchlist">Watchlist</option>
+                </select>
+            </div>
 
-            <label for="nota">Nota</label>
-            <input id="nota" name="nota" type="number" min="1" max="5">
+            <div class="campo">
+                <label for="nota">Nota</label>
+                <input id="nota" name="nota" type="number" min="1" max="5">
+            </div>
 
-            <label for="comentario">Comentário</label>
-            <textarea id="comentario" name="comentario"></textarea>
+            <div class="campo">
+                <label for="comentario">Comentário</label>
+                <textarea id="comentario" name="comentario"></textarea>
+            </div>
 
             <div class="acoes">
-                <button type="submit">Salvar</button>
                 <button type="button">Cancelar</button>
+                <button type="submit">Salvar</button>
             </div>
 
         </form>
