@@ -392,3 +392,68 @@ nav button.ativo {
         --branco: #FFFFFF;
     }
 }
+
+/* ===== ESTILO DE IMPRESSÃO ===== */
+
+@media print {
+
+    /* Redefine as variáveis para impressão em preto e branco */
+    :root {
+        --vermelho: #222222;
+        --vermelho-escuro: #ffffff;
+        --vermelho-medio: #eeeeee;
+        --preto: #ffffff;
+        --branco: #000000;
+
+        --verde: #eeeeee;
+        --amarelo: #eeeeee;
+        --azul: #eeeeee;
+    }
+
+    /* Fundo branco e texto preto */
+    body {
+        background: #ffffff;
+        color: #000000;
+    }
+
+    /* Esconde elementos que não fazem sentido no papel */
+    header .search,
+    header #btn-adicionar,
+    nav,
+    .btn-editar,
+    .btn-remover,
+    footer,
+    #modal {
+        display: none !important;
+    }
+
+    /* Remove sombras e mantém os cards claros */
+    #lista .card {
+        background: #ffffff;
+        color: #000000;
+        box-shadow: none;
+        border: 1px solid #cccccc;
+
+        /* Evita dividir um card entre duas páginas */
+        break-inside: avoid;
+        page-break-inside: avoid;
+    }
+
+    /* Garante que os textos dos cards sejam escuros */
+    #lista .card h2,
+    #lista .card p {
+        color: #000000;
+    }
+
+    /* Mantém os badges legíveis no papel */
+    #lista .badge {
+        background: #eeeeee;
+        color: #000000;
+    }
+
+    /* Evita cores de fundo desnecessárias */
+    * {
+        -webkit-print-color-adjust: economy;
+        print-color-adjust: economy;
+    }
+}
